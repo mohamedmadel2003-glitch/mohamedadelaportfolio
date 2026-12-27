@@ -765,7 +765,25 @@ h2.wipe span{font-size:clamp(44px,7.4vw,118px);letter-spacing:-.01em}
 .wbar{display:none!important}
 
 </style>
-</head>
+<style id="ms-css">
+.ms-wrap{display:grid;grid-template-columns:1fr;gap:22px;direction:rtl;max-width:980px;margin-right:0}
+@media(min-width:901px){.ms-card .pad{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;align-items:center}.ms-card .pad>.take,.ms-card .pad>.ms-name,.ms-card .pad>.ms-sub{grid-column:1}.ms-card .pad>.ms-quote{grid-column:2;grid-row:1/4;margin:0}.ms-card .pad>.ms-tags{grid-column:1;margin-bottom:0}.ms-card .pad>.links{grid-column:2;justify-self:start}}
+.ms-card .pad{padding:26px 26px 28px;position:relative}
+.ms-name{font:900 clamp(40px,5vw,64px)/1.25 "Cairo",sans-serif;margin:6px 0 2px;color:var(--ink)}
+.ms-name small{display:block;font:700 13px "Courier Prime",monospace;letter-spacing:6px;color:var(--c,#ff5a1f);margin-top:2px}
+.ms-sub{font:500 15px/1.7 "Tajawal",sans-serif;color:var(--mute);margin:8px 0 18px}
+.ms-quote{margin:0 0 20px;padding:14px 18px;border-right:3px solid var(--c,#ff5a1f);background:rgba(255,90,31,.07);font:900 clamp(24px,2.6vw,34px)/1.35 "Cairo",sans-serif;color:var(--ink)}
+.ms-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0}
+.ms-tags li{font:700 12px "Courier Prime","Tajawal",monospace;letter-spacing:1px;padding:5px 10px;border:1px solid var(--line,rgba(255,255,255,.15));color:var(--ink)}
+.ms-card .links a{background:var(--c,#ff5a1f);border-color:var(--c,#ff5a1f);color:#0a0a0a}
+.ms-brief{background:rgba(12,12,12,.92);border:1px solid rgba(255,255,255,.08);border-right:2px solid var(--c,#ff5a1f)}
+.ms-row{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:20px 22px;border-bottom:1px solid rgba(255,255,255,.07)}
+.ms-row:last-child{border-bottom:0}
+.ms-k{font:800 16px "Tajawal",sans-serif;color:var(--c,#ff5a1f);display:flex;flex-direction:column;gap:4px}
+.ms-k i{font:700 11px "Courier Prime",monospace;font-style:normal;letter-spacing:2px;color:var(--mute)}
+.ms-row p{margin:0;font:500 15px/1.85 "Tajawal",sans-serif;color:#d6d0c3}
+@media(max-width:900px){.ms-wrap{grid-template-columns:1fr;gap:20px}.ms-row{grid-template-columns:1fr;gap:6px;padding:16px}}
+</style></head>
 <body>
 <div id="leader" aria-hidden="true"><div class="ring"></div><div class="cross"></div><b id="cd">3</b><small>زهقت؟ دوس وتخطّى</small></div>
 <svg id="maze" aria-hidden="true"></svg>
@@ -778,9 +796,9 @@ h2.wipe span{font-size:clamp(44px,7.4vw,118px);letter-spacing:-.01em}
 
 <div class="bar">
   <a href="#top" class="logo">محمد <b>عادل</b></a>
-  <div class="hud"><span class="rec"><i></i>REC</span><span class="pulse"><canvas id="ecg" width="90" height="22"></canvas><b id="bpm">62 BPM</b></span><span id="tc">00:00:00:00</span><span class="hide">SCENE <b id="stn">00</b>/09</span></div>
+  <div class="hud"><span class="rec"><i></i>REC</span><span class="pulse"><canvas id="ecg" width="90" height="22"></canvas><b id="bpm">62 BPM</b></span><span id="tc">00:00:00:00</span><span class="hide">SCENE <b id="stn">00</b>/10</span></div>
 </div>
-<nav id="nav"><a href="#s1"><b>01</b><span>ABOUT</span></a><a href="#s2"><b>02</b><span>EXPERIENCE</span></a><a href="#s2c"><b>03</b><span>CASE STUDY</span></a><a href="#s3"><b>04</b><span>WEB CONTENT</span></a><a href="#s3b"><b>05</b><span>BRAND STORY</span></a><a href="#s4"><b>06</b><span>SOCIAL MEDIA</span></a><a href="#s5"><b>07</b><span>VIDEOS-SCRIPT</span></a><a href="#s6"><b>08</b><span>SEO CONTENT</span></a><a href="#s7"><b>09</b><span>CONTACT</span></a></nav>
+<nav id="nav"><a href="#s1"><b>01</b><span>ABOUT</span></a><a href="#s2"><b>02</b><span>EXPERIENCE</span></a><a href="#s2c"><b>03</b><span>CASE STUDY</span></a><a href="#s3"><b>04</b><span>WEB CONTENT</span></a><a href="#s3b"><b>05</b><span>BRAND STORY</span></a><a href="#s3c"><b>06</b><span>MARKETING STRATEGY</span></a><a href="#s4"><b>07</b><span>SOCIAL MEDIA</span></a><a href="#s5"><b>08</b><span>VIDEOS-SCRIPT</span></a><a href="#s6"><b>09</b><span>SEO CONTENT</span></a><a href="#s7"><b>10</b><span>CONTACT</span></a></nav>
 
 <main>
 <section class="hero" id="top" data-st="0">
@@ -871,8 +889,29 @@ h2.wipe span{font-size:clamp(44px,7.4vw,118px);letter-spacing:-.01em}
 </section>
 
 <div class="cutto" style="transform:rotate(-3.8deg) scale(1.05)" aria-hidden="true"><div style="animation-duration:13s"><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i></div></div>
-<section class="st" id="s4" data-st="6">
-  <header class="sc-head"><div class="slug rv"><span class="sn">SCENE 06</span><span class="sl">INT. معرض الصور — ليل</span><span class="ln"></span></div><h2 class="wipe" data-t="SOCIAL MEDIA"><span>SOCIAL MEDIA</span></h2><p class="action rv">خيوط حمرا بتربط الأدلة. كل بوستر جملة واحدة.. والمتهم دايمًا: السكرول.</p></header>
+<section class="st" id="s3c" data-st="6">
+  <header class="sc-head"><div class="slug rv"><span class="sn">SCENE 06</span><span class="sl">INT. غرفة الخطة — ليل</span><span class="ln"></span></div><h2 class="wipe" data-t="MARKETING STRATEGY"><span>MARKETING STRATEGY</span></h2><p class="action rv">مش بنبيع منتج.. بنبيع اسم الناس تفتكره.</p></header>
+  <div class="wrap ms-wrap">
+    <div class="glass slate-card ms-card rv"><div class="clap"><i></i></div><div class="pad">
+      <span class="big-o">Q1</span>
+      <span class="take">MARKETING PLAN · 2027</span>
+      <h3 class="ms-name">كنزا <small dir="ltr">KANZA</small></h3>
+      <p class="ms-sub">خطة تسويق لبراند هدايا سعودي، الربع الأول 2027</p>
+      <blockquote class="ms-quote">نبيع الاسم<br>قبل المنتج.</blockquote>
+      <ul class="ms-tags"><li dir="ltr">TikTok</li><li dir="ltr">Instagram</li><li dir="ltr">LinkedIn</li><li>لهجة سعودية</li></ul>
+      <div class="links"><a href="https://kanza-plan.pages.dev/" target="_blank" rel="noopener">شوف البلان كاملة ↗</a></div>
+    </div></div>
+    <div class="ms-brief rv">
+      <div class="ms-row"><span class="ms-k"><i>01</i>المشكلة</span><p>كنزا كانت بتتعرض كمنتجات وخامة وسعر، وده بيخلي العميل يقارنها بأي محل هدايا، والاسم نفسه ما بيعلقش معاه.</p></div>
+      <div class="ms-row"><span class="ms-k"><i>02</i>الحل</span><p>وصلت لحل إننا نبيع كنزا، مش نبيع منتجاتها. بمعنى أوضح: هنعمل ماركتنج وستوري قوية للبراند نفسه، والمنتجات تبقى جزء من القصة.<br>نبيع الاسم قبل المنتج؛ المحتوى بيتكلم عن قيمة الهدية للي بيهديها، والمنتج بيظهر كدليل على الذوق، مش كموضوع البوست.<br>الفكرة دي اتحولت لمحاور محتوى، وجدول نشر، وبوستات جاهزة باللهجة السعودية لتيك توك وإنستجرام ولينكدإن.</p></div>
+      <div class="ms-row"><span class="ms-k"><i>03</i>دوري</span><p>قدت استراتيجية المحتوى وتخطيط البلان كلها من <bdi dir="ltr">A–Z</bdi>: حددت منهجية العمل وهيكل الخطة، ووجّهت التموضع والمحاور ونبرة الصوت، وراجعت البوستات.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cutto" style="transform:rotate(-3.8deg) scale(1.05)" aria-hidden="true"><div style="animation-duration:13s"><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i></div></div>
+<section class="st" id="s4" data-st="7">
+  <header class="sc-head"><div class="slug rv"><span class="sn">SCENE 07</span><span class="sl">INT. معرض الصور — ليل</span><span class="ln"></span></div><h2 class="wipe" data-t="SOCIAL MEDIA"><span>SOCIAL MEDIA</span></h2><p class="action rv">خيوط حمرا بتربط الأدلة. كل بوستر جملة واحدة.. والمتهم دايمًا: السكرول.</p></header>
   <div class="wrap">
     <div class="sub-h rv">طوفان <small>TUFFAN</small></div>
     <div class="posters board"><svg class="strings"></svg>
@@ -909,8 +948,8 @@ h2.wipe span{font-size:clamp(44px,7.4vw,118px);letter-spacing:-.01em}
   </div>
 </section>
 <div class="cutto" style="transform:rotate(-4.4deg) scale(1.05)" aria-hidden="true"><div style="animation-duration:10s"><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i></div></div>
-<section class="st" id="s5" data-st="7">
-  <header class="sc-head"><div class="slug rv"><span class="sn">SCENE 07</span><span class="sl">INT. غرفة المونتاج — ليل</span><span class="ln"></span></div><h2 class="wipe" data-t="VIDEOS-SCRIPT"><span>VIDEOS-SCRIPT</span></h2><p class="action rv">النبض بيعلى. صبر المشاهد أقل من ٣ ثواني.. فالسكربت لازم يخطفه من أول كلمة.</p></header>
+<section class="st" id="s5" data-st="8">
+  <header class="sc-head"><div class="slug rv"><span class="sn">SCENE 08</span><span class="sl">INT. غرفة المونتاج — ليل</span><span class="ln"></span></div><h2 class="wipe" data-t="VIDEOS-SCRIPT"><span>VIDEOS-SCRIPT</span></h2><p class="action rv">النبض بيعلى. صبر المشاهد أقل من ٣ ثواني.. فالسكربت لازم يخطفه من أول كلمة.</p></header>
 <div class="wrap camp"><div class="reel-h rv"><b class="reel-n">01</b><div class="reel-t"><span class="reel-k">REEL 01 · MARKET AD</span><h3>إعلان السوق</h3></div><span class="reel-c">1 FILM</span></div><div class="vgrid strip"><div class="rv vcard reel"><div class="film"><div class="vid veq player" data-cur="شغّل" style="--pst:url(market.jpg)"><video src="market.mp4" poster="market.jpg" preload="none" playsinline muted></video><span class="fr-tl">● TAKE 01</span><span class="fr-tr">PREVIEW</span><i class="crn a"></i><i class="crn b"></i><i class="crn c"></i><i class="crn d"></i><span class="play"></span></div></div><div class="rcap"><b class="rcap-n">01</b><div><span class="kick">AD SCRIPT · FEATURED</span><h3>خلينا نشوف السوق ده من جوه</h3></div></div></div></div></div>
 <div class="wrap camp"><div class="reel-h rv"><b class="reel-n">02</b><div class="reel-t"><span class="reel-k">REEL 02 · TOFFAN</span><h3>طوفان</h3></div><span class="reel-c">3 FILMS</span></div><div class="vgrid strip"><div class="rv vcard reel"><div class="film"><div class="vid veq player" data-cur="شغّل" style="--pst:url(toffan1.jpg)"><video src="toffan1.mp4" poster="toffan1.jpg" preload="none" playsinline muted></video><span class="fr-tl">● TAKE 02</span><span class="fr-tr">PREVIEW</span><i class="crn a"></i><i class="crn b"></i><i class="crn c"></i><i class="crn d"></i><span class="play"></span></div></div><div class="rcap"><b class="rcap-n">02</b><div><span class="kick">TOFFAN · BRAND FILM</span><h3>طوفان: فيلم البراند</h3></div></div></div><div class="rv vcard reel"><div class="film"><div class="vid veq player" data-cur="شغّل" style="--pst:url(toffan2.jpg)"><video src="toffan2.mp4" poster="toffan2.jpg" preload="none" playsinline muted></video><span class="fr-tl">● TAKE 03</span><span class="fr-tr">PREVIEW</span><i class="crn a"></i><i class="crn b"></i><i class="crn c"></i><i class="crn d"></i><span class="play"></span></div></div><div class="rcap"><b class="rcap-n">03</b><div><span class="kick">TOFFAN · FILM</span><h3>طوفان: حكاية الحدّاد</h3></div></div></div><div class="rv vcard reel"><div class="film"><div class="vid veq player" data-cur="شغّل" style="--pst:url(toffan3.jpg)"><video src="toffan3.mp4" poster="toffan3.jpg" preload="none" playsinline muted></video><span class="fr-tl">● TAKE 04</span><span class="fr-tr">PREVIEW</span><i class="crn a"></i><i class="crn b"></i><i class="crn c"></i><i class="crn d"></i><span class="play"></span></div></div><div class="rcap"><b class="rcap-n">04</b><div><span class="kick">TOFFAN · FILM</span><h3>طوفان: الجزء التالت</h3></div></div></div></div><div class="swipe"><button class="sw-b sw-prev" aria-label="السابق">→</button><span class="sw-dots"></span><span class="sw-n"></span><button class="sw-b sw-next" aria-label="التالي">←</button><span class="sw-t">اسحب للفيلم اللي بعده</span></div></div>
 <div class="wrap camp"><div class="reel-h rv"><b class="reel-n">03</b><div class="reel-t"><span class="reel-k">REEL 03 · SKY SULTAN</span><h3>سكاي سلطان</h3></div><span class="reel-c">3 FILMS</span></div><div class="vgrid strip"><div class="rv vcard reel"><div class="film"><div class="vid veq player" data-cur="شغّل" style="--pst:url(hejaz.jpg)"><video src="hejaz.mp4" poster="hejaz.jpg" preload="none" playsinline muted></video><span class="fr-tl">● TAKE 05</span><span class="fr-tr">PREVIEW</span><i class="crn a"></i><i class="crn b"></i><i class="crn c"></i><i class="crn d"></i><span class="play"></span></div></div><div class="rcap"><b class="rcap-n">05</b><div><span class="kick">SKY SULTAN</span><h3>سكة حديد الحجاز</h3></div></div></div><div class="rv vcard reel"><div class="film"><div class="vid veq player" data-cur="شغّل" style="--pst:url(bags.jpg)"><video src="bags.mp4" poster="bags.jpg" preload="none" playsinline muted></video><span class="fr-tl">● TAKE 06</span><span class="fr-tr">PREVIEW</span><i class="crn a"></i><i class="crn b"></i><i class="crn c"></i><i class="crn d"></i><span class="play"></span></div></div><div class="rcap"><b class="rcap-n">06</b><div><span class="kick">SKY SULTAN</span><h3>وين تروح الشنط؟</h3></div></div></div><div class="rv vcard reel"><div class="film"><div class="vid veq player" data-cur="شغّل" style="--pst:url(world.jpg)"><video src="world.mp4" poster="world.jpg" preload="none" playsinline muted></video><span class="fr-tl">● TAKE 07</span><span class="fr-tr">PREVIEW</span><i class="crn a"></i><i class="crn b"></i><i class="crn c"></i><i class="crn d"></i><span class="play"></span></div></div><div class="rcap"><b class="rcap-n">07</b><div><span class="kick">SKY SULTAN</span><h3>استهدف أي بلد في العالم</h3></div></div></div></div><div class="swipe"><button class="sw-b sw-prev" aria-label="السابق">→</button><span class="sw-dots"></span><span class="sw-n"></span><button class="sw-b sw-next" aria-label="التالي">←</button><span class="sw-t">اسحب للفيلم اللي بعده</span></div></div>
@@ -920,14 +959,14 @@ h2.wipe span{font-size:clamp(44px,7.4vw,118px);letter-spacing:-.01em}
 </section>
 <div class="cutto" style="transform:rotate(-5.0deg) scale(1.05)" aria-hidden="true"><div style="animation-duration:7s"><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i></div></div>
 <section class="actc a3" style="--lv:1.2" aria-label="ACT III"><div class="act-in"><div class="bars"></div><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wbar"></div><div class="wbar w2"></div><span class="act-k">ACT III</span><h2 class="act-t">الذروة</h2><div class="warn"><em>عضلة الدماغ مش محتاجة تمرينة!</em></div></div></section>
-<section class="st" id="s6" data-st="8">
-  <header class="sc-head"><div class="slug rv"><span class="sn">SCENE 08</span><span class="sl">INT. أرشيف البحث — نهار</span><span class="ln"></span></div><h2 class="wipe" data-t="SEO CONTENT"><span>SEO CONTENT</span></h2><p class="action rv">الذروة. ألف موقع بيتخانقوا على الصفحة الأولى.. وأنا قاعد فوق.</p></header>
+<section class="st" id="s6" data-st="9">
+  <header class="sc-head"><div class="slug rv"><span class="sn">SCENE 09</span><span class="sl">INT. أرشيف البحث — نهار</span><span class="ln"></span></div><h2 class="wipe" data-t="SEO CONTENT"><span>SEO CONTENT</span></h2><p class="action rv">الذروة. ألف موقع بيتخانقوا على الصفحة الأولى.. وأنا قاعد فوق.</p></header>
 <div class="wrap"><div class="seo-top rv"><div class="sub-h" style="margin:0">نتايج جوجل <small>PROOF OF RANKING</small></div><a class="seo-sheet" href="https://docs.google.com/spreadsheets/d/1CUINdUZAyCebvz4P3RGx1y_gy64nC6zxNIkVdrEpl_o/edit?gid=404444451#gid=404444451" target="_blank" rel="noopener">كل المقالات في الشيت ↗</a></div><div class="seo-grid" id="track"><figure class="seo-shot rv" data-full="seo-proof.jpg"><img src="seo-proof.jpg" alt="نتيجة بحث جوجل: أنواع الرياضة المفيدة للجسم" loading="lazy"><figcaption>أنواع الرياضة المفيدة للجسم</figcaption></figure><figure class="seo-shot rv" data-full="seo2.jpg"><img src="seo2.jpg" alt="نتيجة بحث جوجل: موقع لبيع الملابس الرياضية الأصلية" loading="lazy"><figcaption>موقع لبيع الملابس الرياضية الأصلية</figcaption></figure><figure class="seo-shot rv" data-full="seo3.jpg"><img src="seo3.jpg" alt="نتيجة بحث جوجل: فوائد الملابس الرياضية" loading="lazy"><figcaption>فوائد الملابس الرياضية</figcaption></figure><figure class="seo-shot rv" data-full="seo4.jpg"><img src="seo4.jpg" alt="نتيجة بحث جوجل: أفضل موقع لبيع الجزم الرياضية" loading="lazy"><figcaption>أفضل موقع لبيع الجزم الرياضية</figcaption></figure><figure class="seo-shot rv" data-full="seo5.jpg"><img src="seo5.jpg" alt="نتيجة بحث جوجل: ملابس رياضية أديداس للبنات" loading="lazy"><figcaption>ملابس رياضية أديداس للبنات</figcaption></figure><figure class="seo-shot rv" data-full="seo6.jpg"><img src="seo6.jpg" alt="نتيجة بحث جوجل: أفضل ماركات الحقائب المدرسية" loading="lazy"><figcaption>أفضل ماركات الحقائب المدرسية</figcaption></figure><figure class="seo-shot rv" data-full="seo7.jpg"><img src="seo7.jpg" alt="نتيجة بحث جوجل: ملابس رياضية رجالية أديداس" loading="lazy"><figcaption>ملابس رياضية رجالية أديداس</figcaption></figure><figure class="seo-shot rv" data-full="seo8.jpg"><img src="seo8.jpg" alt="نتيجة بحث جوجل: ماركات كابات رجالي (GEO)" loading="lazy"><figcaption>ماركات كابات رجالي (GEO)</figcaption></figure></div></div>
 </section>
 <div class="cutto" style="transform:rotate(0) scale(1.02)" aria-hidden="true"><div style="animation-duration:6s"><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i><span>CUT TO:</span><i></i></div></div>
 <section class="actc res" style="--lv:0" aria-label=""><div class="act-in"><div class="bars"></div><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wbar"></div><div class="wbar w2"></div><h2 class="act-t">وفجأة..</h2></div></section>
-<section class="end" id="s7" data-st="9">
-  <div class="slug rv" style="justify-content:center"><span class="sn">SCENE 09 · CONTACT</span><span class="sl">EXT. المخرج — فجر</span></div>
+<section class="end" id="s7" data-st="10">
+  <div class="slug rv" style="justify-content:center"><span class="sn">SCENE 10 · CONTACT</span><span class="sl">EXT. المخرج — فجر</span></div>
   <h2 class="wipe ar-h" data-t="لقيت المخرج" dir="rtl" style="direction:rtl"><span>لقيت المخرج..</span></h2>
   <div class="cta rv"><p class="cta-k">بس الحكاية لسه ماخلصتش.</p><p class="cta-h">إعلان واحد كتبته جاب <em style="white-space:nowrap">212 أوردر</em>..<br>تخيّل لو كتبتلك 3؟</p></div>
   <div class="btns rv"><a class="btn f" href="https://wa.me/201014796280" target="_blank" rel="noopener">ابعتلي دلوقتي على واتساب</a><a class="btn" href="https://www.linkedin.com/in/mohamedadel11/" target="_blank" rel="noopener">تابعني على لينكدإن ↗</a></div>
