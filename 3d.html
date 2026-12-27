@@ -783,6 +783,59 @@ h2.wipe span{font-size:clamp(44px,7.4vw,118px);letter-spacing:-.01em}
 .ms-k i{font:700 11px "Courier Prime",monospace;font-style:normal;letter-spacing:2px;color:var(--mute)}
 .ms-row p{margin:0;font:500 15px/1.85 "Tajawal",sans-serif;color:#d6d0c3}
 @media(max-width:900px){.ms-wrap{grid-template-columns:1fr;gap:20px}.ms-row{grid-template-columns:1fr;gap:6px;padding:16px}}
+</style><style id="ms2-css">
+.ms-vis{display:block;position:relative;border:1px solid rgba(255,255,255,.1);background:#0d0d0d;overflow:hidden;color:inherit;text-decoration:none;transform:perspective(1400px) rotateX(4deg);transform-origin:50% 0;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;box-shadow:0 30px 80px -30px rgba(255,90,31,.35)}
+.ms-vis:hover{transform:perspective(1400px) rotateX(0);box-shadow:0 40px 100px -30px rgba(255,90,31,.55)}
+.mv-bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#161616;border-bottom:1px solid rgba(255,255,255,.07);direction:ltr}
+.mv-bar span{width:10px;height:10px;border-radius:50%;background:#333}.mv-bar span:first-child{background:#ff5a1f}
+.mv-bar b{font:700 12px "Courier Prime",monospace;color:var(--mute);margin-left:10px;padding:3px 12px;background:#0d0d0d;border:1px solid rgba(255,255,255,.06)}
+.mv-bar em{margin-left:auto;font:700 10px "Courier Prime",monospace;letter-spacing:2px;color:#ff5a1f;font-style:normal}
+.mv-body{position:relative;display:grid;grid-template-columns:200px 1fr;min-height:340px;direction:rtl}
+.mv-side{padding:20px 18px;border-left:1px solid rgba(255,255,255,.06);background:#111}
+.mv-gift{width:74px;height:74px;display:block;margin-bottom:8px;filter:drop-shadow(0 10px 20px rgba(255,90,31,.4));animation:mvbob 4s ease-in-out infinite}
+@keyframes mvbob{50%{transform:translateY(-6px) rotate(-3deg)}}
+.mv-k{font:700 12px "Courier Prime",monospace;letter-spacing:6px;color:#ff5a1f;margin-bottom:14px}
+.mv-nav{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mv-nav li{font:600 13px "Tajawal",sans-serif;color:var(--mute);padding:7px 10px;border-right:2px solid transparent}
+.mv-nav li.on{color:var(--ink);background:rgba(255,90,31,.08);border-right-color:#ff5a1f}
+.mv-main{padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.mv-pillars{display:flex;flex-wrap:wrap;gap:8px}
+.mv-pillars span{font:700 12px "Tajawal",sans-serif;padding:6px 12px;background:#1a1a1a;border:1px solid rgba(255,255,255,.08);color:#d6d0c3}
+.mv-cal-h{display:grid;grid-template-columns:repeat(3,1fr);direction:ltr}
+.mv-cal-h b{font:700 10px "Courier Prime",monospace;letter-spacing:3px;color:var(--mute)}
+.mv-cal{display:grid;grid-template-columns:repeat(28,1fr);gap:4px;direction:ltr}
+.mv-cal i{aspect-ratio:1;background:#1b1b1b;border-radius:2px}
+.mv-cal i.t{background:#ff5a1f}.mv-cal i.i{background:#ece6d9}.mv-cal i.l{background:#6b8fa8}
+.mv-legend{display:flex;gap:14px;direction:ltr;font:700 10px "Courier Prime",monospace;color:var(--mute)}
+.mv-legend span::before{content:"";display:inline-block;width:8px;height:8px;margin-right:5px;vertical-align:middle}
+.mv-legend .t::before{background:#ff5a1f}.mv-legend .i::before{background:#ece6d9}.mv-legend .l::before{background:#6b8fa8}
+.mv-posts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:4px}
+.mv-posts div{height:70px;background:linear-gradient(135deg,#1c1c1c,#141414);border:1px solid rgba(255,255,255,.06);position:relative}
+.mv-posts div::after{content:"";position:absolute;inset:auto 10px 12px 10px;height:6px;background:rgba(255,255,255,.12);box-shadow:0 -12px 0 rgba(255,255,255,.08)}
+.mv-lock{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse 60% 70% at 50% 55%,rgba(10,10,10,.92),rgba(10,10,10,.55) 70%,rgba(10,10,10,.25));backdrop-filter:blur(1.5px)}
+.mv-lock-in{text-align:center;display:grid;gap:10px;justify-items:center;padding:20px}
+.mv-eyebrow{font:700 13px "Tajawal",sans-serif;color:#ff5a1f;letter-spacing:1px}
+.mv-lock strong{font:900 clamp(22px,2.6vw,34px)/1.3 "Cairo",sans-serif;color:var(--ink)}
+.mv-btn{margin-top:6px;font:800 16px "Tajawal",sans-serif;padding:14px 26px;background:#ff5a1f;color:#0a0a0a;box-shadow:0 0 0 0 rgba(255,90,31,.6);animation:mvpulse 2s infinite}
+@keyframes mvpulse{70%{box-shadow:0 0 0 16px rgba(255,90,31,0)}100%{box-shadow:0 0 0 0 rgba(255,90,31,0)}}
+.ms-vis:hover .mv-btn{background:#ece6d9}
+.ms-cta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 24px;padding:22px 24px;border:1px dashed rgba(255,90,31,.5);background:rgba(255,90,31,.05);direction:rtl}
+.ms-cta p{margin:0;font:900 clamp(20px,2.2vw,28px)/1.4 "Cairo",sans-serif;color:var(--ink)}
+.ms-cta p em{font-style:normal;color:#ff5a1f}
+.ms-cta small{grid-column:1;font:500 14px "Tajawal",sans-serif;color:var(--mute)}
+.ms-go{grid-column:2;grid-row:1/3;display:inline-flex;align-items:center;gap:12px;padding:16px 26px;background:#ff5a1f;color:#0a0a0a;font:800 17px "Tajawal",sans-serif;text-decoration:none;transition:.2s}
+.ms-go i{font-style:normal;display:inline-block;transition:transform .2s}
+.ms-go:hover{background:#ece6d9}.ms-go:hover i{transform:translate(-4px,-4px)}
+@media(max-width:900px){
+ .ms-vis{transform:none}
+ .mv-body{grid-template-columns:1fr;min-height:0}
+ .mv-side{display:flex;align-items:center;gap:12px;border-left:0;border-bottom:1px solid rgba(255,255,255,.06);padding:14px}
+ .mv-gift{width:44px;height:44px;margin:0}.mv-k{margin:0}.mv-nav{display:none}
+ .mv-cal{grid-template-columns:repeat(14,1fr)}.mv-cal i:nth-child(n+169){display:none}
+ .mv-posts div{height:48px}
+ .mv-lock strong{font-size:22px}.mv-btn{font-size:15px;padding:12px 20px}
+ .ms-cta{grid-template-columns:1fr;text-align:right}.ms-go{grid-column:1;grid-row:auto;justify-content:center}
+}
 </style></head>
 <body>
 <div id="leader" aria-hidden="true"><div class="ring"></div><div class="cross"></div><b id="cd">3</b><small>زهقت؟ دوس وتخطّى</small></div>
@@ -899,13 +952,36 @@ h2.wipe span{font-size:clamp(44px,7.4vw,118px);letter-spacing:-.01em}
       <p class="ms-sub">خطة تسويق لبراند هدايا سعودي، الربع الأول 2027</p>
       <blockquote class="ms-quote">نبيع الاسم<br>قبل المنتج.</blockquote>
       <ul class="ms-tags"><li dir="ltr">TikTok</li><li dir="ltr">Instagram</li><li dir="ltr">LinkedIn</li><li>لهجة سعودية</li></ul>
-      <div class="links"><a href="https://kanza-plan.pages.dev/" target="_blank" rel="noopener">شوف البلان كاملة ↗</a></div>
+      <div class="links"><a href="https://kanza-plan.pages.dev/" target="_blank" rel="noopener">افتح البلان ↗</a></div>
     </div></div>
+    <a class="ms-vis rv" href="https://kanza-plan.pages.dev/" target="_blank" rel="noopener" aria-label="افتح خطة كنزا كاملة">
+      <div class="mv-bar"><span></span><span></span><span></span><b dir="ltr">kanza-plan.pages.dev</b><em>CONFIDENTIAL · Q1 2027</em></div>
+      <div class="mv-body">
+        <div class="mv-side">
+          <svg class="mv-gift" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="mvg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs><rect x="18" y="46" width="84" height="62" rx="4" fill="url(#mvg)"/><rect x="12" y="34" width="96" height="18" rx="3" fill="#ff8a52"/><rect x="54" y="34" width="12" height="74" fill="#ece6d9"/><path d="M60 34 C44 10 22 16 32 30 C38 38 52 36 60 34 Z M60 34 C76 10 98 16 88 30 C82 38 68 36 60 34 Z" fill="#ece6d9"/></svg>
+          <div class="mv-k">KANZA</div>
+          <ul class="mv-nav"><li class="on">التموضع</li><li>محاور المحتوى</li><li>نبرة الصوت</li><li>جدول النشر</li><li>البوستات</li></ul>
+        </div>
+        <div class="mv-main">
+          <div class="mv-pillars"><span>قيمة الهدية</span><span>ذوق اللي بيهدي</span><span>المناسبة</span><span>المنتج كدليل</span></div>
+          <div class="mv-cal-h"><b>JAN</b><b>FEB</b><b>MAR</b></div>
+          <div class="mv-cal"><i class=""></i><i class="i"></i><i class="l"></i><i class="t"></i><i class=""></i><i class="t"></i><i class="i"></i><i class="i"></i><i class=""></i><i class="l"></i><i class="i"></i><i class="t"></i><i class=""></i><i class="t"></i><i class="t"></i><i class="i"></i><i class=""></i><i class="i"></i><i class="i"></i><i class="l"></i><i class=""></i><i class="l"></i><i class="t"></i><i class="i"></i><i class=""></i><i class="i"></i><i class="i"></i><i class="t"></i><i class=""></i><i class="i"></i><i class="l"></i><i class="t"></i><i class=""></i><i class="t"></i><i class="i"></i><i class="i"></i><i class=""></i><i class="l"></i><i class="i"></i><i class="t"></i><i class=""></i><i class="t"></i><i class="t"></i><i class="i"></i><i class=""></i><i class="i"></i><i class="i"></i><i class="l"></i><i class=""></i><i class="l"></i><i class="t"></i><i class="i"></i><i class=""></i><i class="i"></i><i class="i"></i><i class="t"></i><i class=""></i><i class="i"></i><i class="l"></i><i class="t"></i><i class=""></i><i class="t"></i><i class="i"></i><i class="i"></i><i class=""></i><i class="l"></i><i class="i"></i><i class="t"></i><i class=""></i><i class="t"></i><i class="t"></i><i class="i"></i><i class=""></i><i class="i"></i><i class="i"></i><i class="l"></i><i class=""></i><i class="l"></i><i class="t"></i><i class="i"></i><i class=""></i><i class="i"></i><i class="i"></i><i class="t"></i></div>
+          <div class="mv-legend"><span class="t">TikTok</span><span class="i">Instagram</span><span class="l">LinkedIn</span></div>
+          <div class="mv-posts"><div></div><div></div><div></div></div>
+        </div>
+        <div class="mv-lock"><div class="mv-lock-in">
+          <span class="mv-eyebrow">الخطة كاملة مستنياك</span>
+          <strong>90 يوم · 3 منصات · بوستات جاهزة</strong>
+          <span class="mv-btn">افتح البلان وشوف بنفسك ↗</span>
+        </div></div>
+      </div>
+    </a>
     <div class="ms-brief rv">
       <div class="ms-row"><span class="ms-k"><i>01</i>المشكلة</span><p>كنزا كانت بتتعرض كمنتجات وخامة وسعر، وده بيخلي العميل يقارنها بأي محل هدايا، والاسم نفسه ما بيعلقش معاه.</p></div>
       <div class="ms-row"><span class="ms-k"><i>02</i>الحل</span><p>وصلت لحل إننا نبيع كنزا، مش نبيع منتجاتها. بمعنى أوضح: هنعمل ماركتنج وستوري قوية للبراند نفسه، والمنتجات تبقى جزء من القصة.<br>نبيع الاسم قبل المنتج؛ المحتوى بيتكلم عن قيمة الهدية للي بيهديها، والمنتج بيظهر كدليل على الذوق، مش كموضوع البوست.<br>الفكرة دي اتحولت لمحاور محتوى، وجدول نشر، وبوستات جاهزة باللهجة السعودية لتيك توك وإنستجرام ولينكدإن.</p></div>
       <div class="ms-row"><span class="ms-k"><i>03</i>دوري</span><p>قدت استراتيجية المحتوى وتخطيط البلان كلها من <bdi dir="ltr">A–Z</bdi>: حددت منهجية العمل وهيكل الخطة، ووجّهت التموضع والمحاور ونبرة الصوت، وراجعت البوستات.</p></div>
     </div>
+    <div class="ms-cta"><p>عايز تشوف إزاي بعنا <em>اسم</em> قبل ما نبيع منتج؟</p><a class="ms-go" href="https://kanza-plan.pages.dev/" target="_blank" rel="noopener"><span>ادخل جوه البلان</span><i>↗</i></a><small>المحاور، جدول النشر، والبوستات باللهجة السعودية</small></div>
   </div>
 </section>
 
